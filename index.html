@@ -11,13 +11,15 @@
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('a[href*="skool.com"]');
     if (a) gtag('event', 'join_group_click', {link_url: a.href, link_text: (a.textContent||'').trim().slice(0,60), page_path: location.pathname});
+    var b = e.target.closest && e.target.closest('a[href*="crmvo.com/widget/bookings"]');
+    if (b) gtag('event', 'book_call_click', {link_text: (b.textContent||'').trim().slice(0,60), page_path: location.pathname});
   });
 </script>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Profits Through Purpose | Take Control of Your Time &amp; Money for the Kingdom</title>
-<meta name="description" content="Most men are caught up in everyday life but know they were made for more. Profits Through Purpose helps men take control of their time and money so they can put it toward the Kingdom of God. Led by Chris Deloach.">
+<title>Profits Through Purpose | Men's Brotherhood &amp; Sales Coaching with Chris Deloach</title>
+<meta name="description" content="Profits Through Purpose helps men take control of their time and money so they can put it toward the Kingdom of God. Join the brotherhood free, or get 1:1 sales coaching with Chris Deloach.">
 <meta name="theme-color" content="#050505">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
@@ -25,8 +27,8 @@
 <link rel="canonical" href="https://profitsthroughpurpose.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Profits Through Purpose">
-<meta property="og:title" content="Profits Through Purpose | Take Control of Your Time &amp; Money for the Kingdom">
-<meta property="og:description" content="We help men take control of their time and their money so they can put it toward the Kingdom of God.">
+<meta property="og:title" content="Profits Through Purpose | Men's Brotherhood &amp; Sales Coaching with Chris Deloach">
+<meta property="og:description" content="A brotherhood that helps men take control of their time and money for the Kingdom, plus 1:1 sales coaching with Chris Deloach.">
 <meta property="og:url" content="https://profitsthroughpurpose.com/">
 <meta property="og:image" content="https://profitsthroughpurpose.com/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -37,13 +39,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://profitsthroughpurpose.com/#website", "url": "https://profitsthroughpurpose.com/", "name": "Profits Through Purpose", "description": "Helping men take control of their time and their money so they can put it toward the Kingdom of God.", "publisher": {"@id": "https://profitsthroughpurpose.com/#org"}, "inLanguage": "en-US"}, {"@type": "Organization", "@id": "https://profitsthroughpurpose.com/#org", "name": "Profits Through Purpose", "legalName": "CCD Agency, LLC", "url": "https://profitsthroughpurpose.com/", "email": "chris@profitsthroughpurpose.com", "founder": {"@id": "https://profitsthroughpurpose.com/#chris"}, "areaServed": "US", "description": "A brotherhood that helps men take control of their time and their money so they can put it toward the Kingdom of God, plus business and sales coaching with Chris Deloach.", "sameAs": ["https://www.skool.com/profits-through-purpose-8819", "https://www.youtube.com/channel/UCFqIUKQBpcdxHYGtKY1C3Lg", "https://www.instagram.com/ptp.funding", "https://www.facebook.com/profitsthroughpurposeconsulting/", "https://www.tiktok.com/@chrisdeloach1", "https://www.linkedin.com/company/profits-through-purpose/"], "logo": "https://profitsthroughpurpose.com/assets/icon-180.png", "image": "https://profitsthroughpurpose.com/assets/og.png", "foundingDate": "2023", "slogan": "Build the business. Serve the calling."}, {"@type": "Person", "@id": "https://profitsthroughpurpose.com/#chris", "name": "Chris Deloach", "url": "https://profitsthroughpurpose.com/about/", "jobTitle": "Business Coach and Founder", "worksFor": {"@id": "https://profitsthroughpurpose.com/#org"}, "knowsAbout": ["business coaching", "business credit", "small business funding", "sales", "entrepreneurship"], "description": "Founder of Profits Through Purpose. Roughly 20 years in sales and business, including running a multi-million-dollar insurance agency, now coaching men on building and funding businesses.", "image": "https://profitsthroughpurpose.com/assets/chris-deloach.jpeg", "sameAs": ["https://www.youtube.com/channel/UCFqIUKQBpcdxHYGtKY1C3Lg", "https://www.tiktok.com/@chrisdeloach1"]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://profitsthroughpurpose.com/#website", "url": "https://profitsthroughpurpose.com/", "name": "Profits Through Purpose", "description": "A brotherhood for men of faith, plus 1:1 sales coaching with Chris Deloach.", "publisher": {"@id": "https://profitsthroughpurpose.com/#org"}, "inLanguage": "en-US"}, {"@type": "Organization", "@id": "https://profitsthroughpurpose.com/#org", "name": "Profits Through Purpose", "legalName": "CCD Agency, LLC", "url": "https://profitsthroughpurpose.com/", "email": "chris@profitsthroughpurpose.com", "founder": {"@id": "https://profitsthroughpurpose.com/#chris"}, "areaServed": "US", "description": "A brotherhood that helps men take control of their time and their money so they can put it toward the Kingdom of God, plus one-on-one sales coaching and business coaching with Chris Deloach.", "sameAs": ["https://www.skool.com/profits-through-purpose-8819", "https://www.youtube.com/channel/UCFqIUKQBpcdxHYGtKY1C3Lg", "https://www.instagram.com/ptp.funding", "https://www.facebook.com/profitsthroughpurposeconsulting/", "https://www.tiktok.com/@chrisdeloach1", "https://www.linkedin.com/company/profits-through-purpose/"], "logo": "https://profitsthroughpurpose.com/assets/icon-180.png", "image": "https://profitsthroughpurpose.com/assets/og.png", "foundingDate": "2023", "knowsAbout": ["sales coaching", "1:1 sales coaching", "sales training", "business coaching", "men's brotherhood"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@id": "https://profitsthroughpurpose.com/sales-coaching/#service"}}]}, {"@type": "Person", "@id": "https://profitsthroughpurpose.com/#chris", "name": "Chris Deloach", "url": "https://profitsthroughpurpose.com/about/", "jobTitle": "Sales Coach and Founder", "worksFor": {"@id": "https://profitsthroughpurpose.com/#org"}, "knowsAbout": ["sales coaching", "sales training", "sales leadership", "objection handling", "business coaching", "entrepreneurship"], "description": "Founder of Profits Through Purpose and author of There's No Such Thing as Shopping. More than 23 years in sales and sales leadership, now coaching people who sell and leading a brotherhood for men of faith.", "image": "https://profitsthroughpurpose.com/assets/chris-deloach.jpeg", "sameAs": ["https://www.youtube.com/channel/UCFqIUKQBpcdxHYGtKY1C3Lg", "https://www.tiktok.com/@chrisdeloach1"]}]}</script>
 <style>.bk{display:grid;grid-template-columns:minmax(200px,300px) 1fr;gap:48px;align-items:center}.bk-cover img{width:100%;height:auto;display:block;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px rgba(212,163,80,.25)}@media(max-width:760px){.bk{grid-template-columns:1fr;gap:28px}.bk-cover{max-width:240px}}</style>
 </head>
 <body class="hm">
 <header><div class="wrap">
 <a class="brand" href="/"><img src="/assets/mark.png" alt="" width="24" height="33"><span>Profits Through Purpose</span></a>
-<nav><a class="hide-m" href="/about/">About</a><a href="/the-path/">The Path</a><a href="/coaching/">Coaching</a><a class="hide-m" href="/reviews/">Reviews</a><a class="hide-m" href="/blog/">Blog</a><a href="/work-with-me/">Work With Me</a><a class="join" href="https://www.skool.com/profits-through-purpose-8819" target="_blank" rel="noopener">Join Free</a></nav>
+<nav><a class="hide-m" href="/about/">About</a><a class="hide-m" href="/the-path/">The Path</a><a href="/sales-coaching/">Sales Coaching</a><a href="/book/">Free Book</a><a class="hide-m" href="/reviews/">Reviews</a><a class="hide-m" href="/blog/">Blog</a><a class="hide-m" href="/work-with-me/">Work With Me</a><a class="join" href="https://www.skool.com/profits-through-purpose-8819" target="_blank" rel="noopener">Join Free</a></nav>
 </div></header>
 <section class="hero">
 <img class="bigmark" src="/assets/mark.png" alt="">
@@ -52,11 +54,36 @@
 <h1>You were made for more <span class="g">than the daily grind.</span></h1>
 <p class="sub">Most men are caught up in everyday life, but they know God put something on them they're supposed to do. We help you take control of your time and your money so you can put them toward the Kingdom and the calling on your life.</p>
 <a class="cta-big" href="https://www.skool.com/profits-through-purpose-8819" target="_blank" rel="noopener">Join the group free</a>
+<span class="alt-link"><a href="/sales-coaching/">Here for sales coaching? Start here &rarr;</a></span>
 <div class="stats">
 <div><div class="n">1</div><div class="l">Live call<br>every week</div></div>
-<div><div class="n">20<i>+</i></div><div class="l">Years building<br>businesses</div></div>
+<div><div class="n">23<i>+</i></div><div class="l">Years in sales<br>and leadership</div></div>
 <div><div class="n">$0</div><div class="l">To join<br>right now</div></div>
 </div>
+</div>
+</section>
+
+<section class="sec">
+<div class="w">
+<span class="k">Two ways in</span>
+<h2>Pick where <span class="g">you start.</span></h2>
+<div class="paths">
+<a class="path" href="https://www.skool.com/profits-through-purpose-8819" target="_blank" rel="noopener"><span class="tg">The brotherhood</span><h3>Join the men's group</h3><p>Men of faith taking control of their time and money and putting it toward the Kingdom. A live call every week, courses, and men who tell you the truth.</p><span class="go">Join free &rarr;</span></a>
+<a class="path alt" href="/sales-coaching/"><span class="tg">Sales coaching</span><h3>Work with Chris one-on-one</h3><p>Private sales coaching on your real calls and real deals, for anyone who sells a service. Month to month, from $497.</p><span class="go">See sales coaching &rarr;</span></a>
+</div>
+</div>
+</section>
+
+<section class="sec tint">
+<div class="w">
+<div class="bk" style="max-width:920px;margin:0 auto">
+<div class="bk-cover"><a href="/book/" style="border:0"><img src="/book/book-cover.jpg" alt="There's No Such Thing as Shopping, a free book by Chris Deloach" width="400" height="640"></a></div>
+<div style="text-align:left">
+<span class="k" style="text-align:left">Free book</span>
+<h2 style="text-align:left;margin-left:0">There's no such thing as <span class="g">shopping.</span></h2>
+<p class="lead" style="text-align:left;margin-left:0">My short, no-fluff sales book. Why your prospects aren't tire kickers, and how to find the real problem they came to solve. Fifteen ten-minute chapters, each with something to try on your next call.</p>
+<div class="btns"><a class="btn b1" href="/book/">Get the free book &rarr;</a></div>
+</div></div>
 </div>
 </section>
 
@@ -114,31 +141,18 @@
 <div class="w">
 <span class="k">Before you ask</span>
 <h2>Got <span class="g">questions?</span></h2>
-<div class="faq"><details><summary>So what is Profits Through Purpose, in one sentence?</summary><p>We help men take control of their time and their money so they can put it toward the Kingdom of God. The group is where that happens. Coaching is there if you want more one-on-one help.</p></details><details><summary>Do I have to be a Christian?</summary><p>No. This is built on faith and I won't pretend otherwise, but the door isn't conditional. If you respect the work and the men in the room, you're welcome.</p></details><details><summary>Is this a credit or funding company?</summary><p>No. Credit and funding are taught inside because they're one way men take control of their time and money. They're tools, not the point. We're not a lender or a credit repair service.</p></details><details><summary>What does it cost?</summary><p>Right now, nothing. It'll become a paid monthly membership as it grows, but men who come in now keep their founding spot. No card, no trial that quietly bills you.</p></details><details><summary>How much time does it take?</summary><p>As much as you've got. Courses are self-paced and live calls are recorded. The men who get the most out of it show up to one call a week and post when they're stuck.</p></details></div>
+<div class="faq"><details><summary>So what is Profits Through Purpose, in one sentence?</summary><p>We help men take control of their time and their money so they can put it toward the Kingdom of God. The group is where that happens. One-on-one sales and business coaching is there if you want a coach in your corner.</p></details><details><summary>Do I have to be a Christian?</summary><p>No. This is built on faith and I won't pretend otherwise, but the door isn't conditional. If you respect the work and the men in the room, you're welcome.</p></details><details><summary>Is this a credit or funding company?</summary><p>No. Credit and funding are taught inside because they're one way men take control of their time and money. They're tools, not the point. We're not a lender or a credit repair service.</p></details><details><summary>What does it cost?</summary><p>Right now, nothing. It'll become a paid monthly membership as it grows, but men who come in now keep their founding spot. No card, no trial that quietly bills you.</p></details><details><summary>How much time does it take?</summary><p>As much as you've got. Courses are self-paced and live calls are recorded. The men who get the most out of it show up to one call a week and post when they're stuck.</p></details></div>
 <div class="center"><a class="btn b2" href="/faq/">All questions</a></div>
 </div>
 </section>
 
 <section class="sec">
 <div class="w">
-<div class="bk" style="max-width:920px;margin:0 auto">
-<div class="bk-cover"><a href="/book/" style="border:0"><img src="/book/book-cover.jpg" alt="There's No Such Thing as Shopping, a free book by Chris Deloach" width="400" height="640" loading="lazy"></a></div>
-<div style="text-align:left">
-<span class="k">Free book</span>
-<h2>There's no such thing as <span class="g">shopping.</span></h2>
-<p class="lead">My short, no-fluff sales book. Why your prospects aren't tire kickers, and how to find the real problem they came to solve. Fifteen ten-minute chapters, each with something to try on your next call.</p>
-<div class="btns"><a class="btn b1" href="/book/">Get the free book &rarr;</a></div>
-</div></div>
-</div>
-</section>
-
-<section class="sec">
-<div class="w">
-<span class="k">Separate from the group</span>
+<span class="k">Coaching with Chris</span>
 <h2>Want one-on-one help? <span class="g">Coaching with Chris.</span></h2>
-<p class="lead">Some men want a coach in their corner, or need a sales leader for their company. That's a separate service. You don't need it to join the group.</p>
+<p class="lead">Some people want a coach in their corner, or need a sales leader for their company. Coaching is its own service. You don't need to be in the group to work with me, and you don't need coaching to join the group.</p>
 <div class="pillars">
-<a class="pillar" href="/business-coaching/"><div class="ic">01</div><h3>Business Coaching</h3><p>Pick the right model, fix the foundation, and build something that doesn't own you.</p><span class="more">Learn more →</span></a><a class="pillar" href="/sales-coaching/"><div class="ic">02</div><h3>Sales Coaching</h3><p>Stop pitching. Learn to find the real problem and let the close take care of itself.</p><span class="more">Learn more →</span></a><a class="pillar" href="/purpose-coaching/"><div class="ic">03</div><h3>Life & Purpose Coaching</h3><p>Get clear on what God is calling you to build before you build another thing.</p><span class="more">Learn more →</span></a><a class="pillar" href="/business-credit/"><div class="ic">04</div><h3>Business Credit</h3><p>Fix your own credit and build business credit that stands apart from your personal credit.</p><span class="more">Learn more →</span></a><a class="pillar" href="/business-funding/"><div class="ic">05</div><h3>Business Funding</h3><p>Understand your capital options and when borrowing makes sense.</p><span class="more">Learn more →</span></a><a class="pillar" href="/work-with-me/"><div class="ic">06</div><h3>Fractional Sales Leader</h3><p>Need someone to build, train, and lead your sales team? I can step in part-time.</p><span class="more">See how it works →</span></a>
+<a class="pillar" href="/business-coaching/"><div class="ic">01</div><h3>Business Coaching</h3><p>Pick the right model, fix the foundation, and build something that doesn't own you.</p><span class="more">Learn more →</span></a><a class="pillar" href="/sales-coaching/"><div class="ic">02</div><h3>Sales Coaching</h3><p>Stop pitching. Learn to find the real problem and let the close take care of itself. One-on-one, from $497 a month.</p><span class="more">See pricing →</span></a><a class="pillar" href="/purpose-coaching/"><div class="ic">03</div><h3>Life & Purpose Coaching</h3><p>Get clear on what God is calling you to build before you build another thing.</p><span class="more">Learn more →</span></a><a class="pillar" href="/business-credit/"><div class="ic">04</div><h3>Business Credit</h3><p>Fix your own credit and build business credit that stands apart from your personal credit.</p><span class="more">Learn more →</span></a><a class="pillar" href="/business-funding/"><div class="ic">05</div><h3>Business Funding</h3><p>Understand your capital options and when borrowing makes sense.</p><span class="more">Learn more →</span></a><a class="pillar" href="/work-with-me/"><div class="ic">06</div><h3>Fractional Sales Leader</h3><p>Need someone to build, train, and lead your sales team? I can step in part-time.</p><span class="more">See how it works →</span></a>
 </div>
 <div class="btns" style="justify-content:center;margin-top:34px"><a class="btn b1" href="https://link.crmvo.com/widget/bookings/intromeetingppf" target="_blank" rel="noopener">Book a call with Chris &rarr;</a><a class="btn b2" href="/coaching/">All coaching</a></div>
 </div>
@@ -150,7 +164,7 @@
 <h2>What people I've coached <span class="g">are saying</span></h2>
 <div class="revs"><article class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><h3>The best mentor I&#x27;ve had by far</h3><p>“His insights on how to handle objections and how to close clients is top notch. I&#x27;ve been an advisor for 25 years and have had dozens of mentors. Chris is the best I&#x27;ve had by far.”</p><div class="by"><div><strong>Chris Wright</strong><span>Financial advisor · 25 years</span></div><a href="https://www.trustpilot.com/reviews/6973c4cf73dee3e7cbc3ca51" target="_blank" rel="noopener">Verified on Trustpilot ↗</a></div></article><article class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><h3>Second to none</h3><p>“His technical knowledge and his grasp of how it applies to the real world is second to none. This is an industry of “con men” and it is very easy to become jaded and cynical in nature. This program, especially under Chris&#x27; oversight, has been a solid experience.”</p><div class="by"><div><strong>Wayne Casey</strong><span>Financial advisor</span></div><a href="https://www.trustpilot.com/reviews/6a7dea91691861e5843f9202" target="_blank" rel="noopener">Verified on Trustpilot ↗</a></div></article><article class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><h3>The challenge I needed</h3><p>“The coaching I&#x27;ve received has been straightforward, practical, and enough of a challenge that sparked commitment to the process. Chris has a great way of helping me slow down, get clear, and connect with a client&#x27;s ‘Why’ before jumping into strategy.”</p><div class="by"><div><strong>Bethel</strong><span>Financial advisor</span></div><a href="https://www.trustpilot.com/reviews/69333d5359bce003d9666d8f" target="_blank" rel="noopener">Verified on Trustpilot ↗</a></div></article></div>
 <div class="center"><a class="btn b2" href="/reviews/">Read all reviews</a></div>
-<p class="note" style="text-align:center;margin-top:18px">These reviews are from business owners I've coached professionally, not reviews of the group. Past results are not a promise of yours. <a href="/disclaimer.html">Disclaimer</a>.</p>
+<p class="note" style="text-align:center;margin-top:18px">These reviews are from people I've coached professionally, not reviews of the group. Past results are not a promise of yours. <a href="/disclaimer.html">Disclaimer</a>.</p>
 </div>
 </section>
 
@@ -164,7 +178,7 @@
 <footer><div class="wrap"><div class="cols">
 <div><h5>Coaching</h5><a href="/coaching/">All coaching</a><a href="/business-coaching/">Business Coaching</a><a href="/sales-coaching/">Sales Coaching</a><a href="/purpose-coaching/">Life &amp; Purpose Coaching</a></div>
 <div><h5>Capital</h5><a href="/business-credit/">Business Credit</a><a href="/business-funding/">Business Funding</a></div>
-<div><h5>Learn</h5><a href="/the-path/">The Path</a><a href="/about/">About Chris Deloach</a><a href="/reviews/">Reviews</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a></div>
+<div><h5>Learn</h5><a href="/the-path/">The Path</a><a href="/book/">Free Book</a><a href="/about/">About Chris Deloach</a><a href="/reviews/">Reviews</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a></div>
 <div><h5>Connect</h5><a href="https://www.skool.com/profits-through-purpose-8819" target="_blank" rel="noopener">Join the group on Skool</a><a href="/work-with-me/">Work with Chris 1:1</a><a href="https://www.youtube.com/channel/UCFqIUKQBpcdxHYGtKY1C3Lg" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/ptp.funding" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@chrisdeloach1" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/profitsthroughpurposeconsulting/" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/company/profits-through-purpose/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:chris@profitsthroughpurpose.com">Email Chris</a></div>
 </div><div class="cp">&copy; 2026 Profits Through Purpose &middot; CCD Agency, LLC &middot; <a style="display:inline" href="/">Home</a> &middot; <a style="display:inline" href="/terms.html">Terms</a> &middot; <a style="display:inline" href="/privacy.html">Privacy</a> &middot; <a style="display:inline" href="/disclaimer.html">Disclaimer</a><br>We help men take control of their time and their money so they can put it toward the Kingdom of God.<br>Educational content only. Not legal, tax, or financial advice. No results are guaranteed.</div></div></footer>
 <div class="sticky"><a href="https://www.skool.com/profits-through-purpose-8819" target="_blank" rel="noopener">Join the group free &rarr;</a></div>
