@@ -11,13 +11,15 @@
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('a[href*="skool.com"]');
     if (a) gtag('event', 'join_group_click', {link_url: a.href, link_text: (a.textContent||'').trim().slice(0,60), page_path: location.pathname});
+    var b = e.target.closest && e.target.closest('a[href*="crmvo.com/widget/bookings"]');
+    if (b) gtag('event', 'book_call_click', {link_text: (b.textContent||'').trim().slice(0,60), page_path: location.pathname});
   });
 </script>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sales Coaching for Business Owners | Profits Through Purpose</title>
-<meta name="description" content="Sales coaching for business owners. Learn to find the real problem, handle objections without pressure, and close more of the right clients. Taught by Chris Deloach.">
+<title>1:1 Sales Coaching with Chris Deloach | Profits Through Purpose</title>
+<meta name="description" content="One-on-one sales coaching for anyone who sells a service: owners, advisors, agents, consultants and contractors. Find the real problem, handle objections once, and close without pressure. From $497 a month, month to month.">
 <meta name="theme-color" content="#050505">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
@@ -25,8 +27,8 @@
 <link rel="canonical" href="https://profitsthroughpurpose.com/sales-coaching/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Profits Through Purpose">
-<meta property="og:title" content="Sales Coaching for Business Owners | Profits Through Purpose">
-<meta property="og:description" content="Sales coaching for business owners. Learn to find the real problem, handle objections without pressure, and close more of the right clients. Taught by Chris Deloach.">
+<meta property="og:title" content="1:1 Sales Coaching with Chris Deloach | Profits Through Purpose">
+<meta property="og:description" content="One-on-one sales coaching for anyone who sells a service: owners, advisors, agents, consultants and contractors. Find the real problem, handle objections once, and close without pressure. From $497 a month, month to month.">
 <meta property="og:url" content="https://profitsthroughpurpose.com/sales-coaching/">
 <meta property="og:image" content="https://profitsthroughpurpose.com/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -37,60 +39,78 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "Sales Coaching", "description": "Sales coaching for business owners. Learn to find the real problem, handle objections without pressure, and close more of the right clients. Taught by Chris Deloach.", "url": "https://profitsthroughpurpose.com/sales-coaching/", "provider": {"@id": "https://profitsthroughpurpose.com/#org"}, "areaServed": {"@type": "Country", "name": "United States"}, "serviceType": "Sales Coaching"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "I am not a natural salesperson. Will this work for me?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. This approach is built on listening and asking better questions, not on charisma or pressure. Most owners find it easier than what they were doing."}}, {"@type": "Question", "name": "Do you teach scripts?", "acceptedAnswer": {"@type": "Answer", "text": "You get structure, not lines to read. People can tell when they are being read to. You learn the order of the conversation and put it in your own words."}}, {"@type": "Question", "name": "What kind of businesses is this for?", "acceptedAnswer": {"@type": "Answer", "text": "Owners and solo operators who sell a service or a higher-priced offer through conversations: coaches, consultants, contractors, agencies, and the like."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://profitsthroughpurpose.com/"}, {"@type": "ListItem", "position": 2, "name": "Sales Coaching", "item": "https://profitsthroughpurpose.com/sales-coaching/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "@id": "https://profitsthroughpurpose.com/sales-coaching/#service", "name": "1:1 Sales Coaching", "description": "One-on-one sales coaching for anyone who sells a service: owners, advisors, agents, consultants and contractors. Find the real problem, handle objections once, and close without pressure. From $497 a month, month to month.", "url": "https://profitsthroughpurpose.com/sales-coaching/", "provider": {"@id": "https://profitsthroughpurpose.com/#org"}, "areaServed": {"@type": "Country", "name": "United States"}, "serviceType": "Sales Coaching", "audience": {"@type": "BusinessAudience", "name": "Business owners, financial advisors, insurance agents, consultants and sales professionals"}, "offers": [{"@type": "Offer", "name": "1:1 Sales Coaching", "price": "497", "priceCurrency": "USD", "url": "https://profitsthroughpurpose.com/sales-coaching/#pricing", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "497", "priceCurrency": "USD", "billingDuration": "P1M"}}, {"@type": "Offer", "name": "1:1 Sales Coaching, Weekly", "price": "997", "priceCurrency": "USD", "url": "https://profitsthroughpurpose.com/sales-coaching/#pricing", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "997", "priceCurrency": "USD", "billingDuration": "P1M"}}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is this for?", "acceptedAnswer": {"@type": "Answer", "text": "Anyone who sells a service through conversations: business owners, financial advisors, insurance agents, consultants, contractors, coaches, and sales reps. If your income depends on what happens on a call or across a table, this fits."}}, {"@type": "Question", "name": "Is there a contract?", "acceptedAnswer": {"@type": "Answer", "text": "No. Coaching is month to month. Stay as long as it is paying for itself."}}, {"@type": "Question", "name": "What happens on a coaching call?", "acceptedAnswer": {"@type": "Answer", "text": "We work on your real deals. You bring a call that went sideways or a prospect who went quiet, we find the moment it turned, and you leave with what to say next. Then we role-play it until it sounds like you."}}, {"@type": "Question", "name": "I am not a natural salesperson. Will this work for me?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. This is built on listening and asking better questions, not on charisma or pressure. Most people find it easier than what they were doing."}}, {"@type": "Question", "name": "Do you teach scripts?", "acceptedAnswer": {"@type": "Answer", "text": "You get structure, not lines to read. People can tell when they are being read to. You learn the order of the conversation and put it in your own words."}}, {"@type": "Question", "name": "Do you coach sales teams?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If you need a team trained or a part-time sales leader, that is a separate engagement. Book a call and we will scope it."}}, {"@type": "Question", "name": "How do I start?", "acceptedAnswer": {"@type": "Answer", "text": "Book a free intro call. We talk through what you sell, where deals are stalling, and which option fits. If I can't help, I'll tell you on that call."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://profitsthroughpurpose.com/"}, {"@type": "ListItem", "position": 2, "name": "Sales Coaching", "item": "https://profitsthroughpurpose.com/sales-coaching/"}]}]}</script>
 </head>
 <body>
 <header><div class="wrap">
 <a class="brand" href="/"><img src="/assets/mark.png" alt="" width="24" height="33"><span>Profits Through Purpose</span></a>
-<nav><a class="hide-m" href="/about/">About</a><a href="/the-path/">The Path</a><a href="/coaching/">Coaching</a><a class="hide-m" href="/reviews/">Reviews</a><a class="hide-m" href="/blog/">Blog</a><a href="/work-with-me/">Work With Me</a><a class="join" href="https://www.skool.com/profits-through-purpose-8819" target="_blank" rel="noopener">Join Free</a></nav>
+<nav><a class="hide-m" href="/about/">About</a><a class="hide-m" href="/the-path/">The Path</a><a href="/sales-coaching/">Sales Coaching</a><a href="/book/">Free Book</a><a class="hide-m" href="/reviews/">Reviews</a><a class="hide-m" href="/blog/">Blog</a><a class="hide-m" href="/work-with-me/">Work With Me</a><a class="join" href="https://www.skool.com/profits-through-purpose-8819" target="_blank" rel="noopener">Join Free</a></nav>
 </div></header>
 <div class="hd"><div class="wrap">
 <div class="crumb" style="padding:0 0 26px"><a href="/">Home</a> / Sales Coaching</div>
-<span class="k">Sales Coaching</span>
+<span class="k">1:1 Sales Coaching with Chris Deloach</span>
 <h1>Stop pitching. Start <span class="g">closing.</span></h1>
-<p class="lede">Sales coaching for owners who are tired of chasing, discounting, and hearing "let me think about it."</p>
-
+<p class="lede">One-on-one sales coaching for people who are tired of chasing, discounting, and hearing "let me think about it." We work on your real calls and your real deals.</p>
+<div class="btns"><a class="btn b1" href="https://link.crmvo.com/widget/bookings/intromeetingppf" target="_blank" rel="noopener">Book a free intro call &rarr;</a><a class="btn b2" href="#pricing">See pricing</a></div>
+<p class="sm" style="margin-top:14px;font-size:13px;color:var(--fg4)">Month to month. No contract. 23+ years in sales and sales leadership.</p>
 </div></div>
 <main><div class="wrap">
 
-<h2>The goal of a sales call is not the sale. It is clarity.</h2>
-<p>If someone books time with you, they have a problem. If everything were fine, they would not be there. Your job is to find out what the problem really is, what it is costing them, and whether you are the right person to fix it. Do that well and the close is the easy part.</p>
-<p>Most owners do the opposite. They talk too much, hand over the whole plan for free, and then wonder why the prospect needs three days to think about it.</p>
+<h2>If they showed up, they're not shopping.</h2>
+<p>Nobody books a call, fills out a form, or walks through your door for no reason. Something brought them there. Most deals are lost because the person selling never found out what that something was.</p>
+<p>Instead they talk too much, hand over the whole plan for free, and then wonder why the prospect needs three days to think about it. That's what we fix.</p>
+
+<h2>Who this is for</h2>
+<p>Anyone whose income depends on a conversation. I've coached business owners, financial advisors, insurance agents, consultants, contractors, and sales reps. The product changes. The conversation doesn't.</p>
 
 <h2>What we work on</h2>
 <ul>
+<li><strong>Finding the real problem.</strong> What a prospect asks about is the symptom. You'll learn to get under it.</li>
 <li><strong>Listening twice as much as you talk.</strong> People hide the real issue behind a wall. Go quiet and it comes out.</li>
-<li><strong>Pressure-testing the problem early.</strong> If they cannot answer your first three questions clearly, there is nothing to solve yet.</li>
-<li><strong>The one question that matters:</strong> what happens if you do not fix this? If the answer is nothing, nothing is what they will do.</li>
-<li><strong>Not giving away the whole cow.</strong> If the fix sounds easy, they will not see the value. Let it be their idea.</li>
-<li><strong>Handling "I need to think about it" and "I need to talk to my spouse"</strong> without pressure and without chasing.</li>
-<li><strong>Knowing when to walk away.</strong> Not every lead is a good lead. Protect your time.</li>
-<li><strong>Reviewing your own calls.</strong> After every call, ask where you cut a corner. That habit alone will raise your close rate.</li>
+<li><strong>The one question that matters:</strong> what happens if you don't fix this? If the answer is nothing, nothing is what they'll do.</li>
+<li><strong>Not giving away the whole cow.</strong> If the fix sounds easy, they won't see the value.</li>
+<li><strong>Handling objections once.</strong> "I need to think about it" and "I need to talk to my spouse," without pressure and without chasing.</li>
+<li><strong>Closing on two questions:</strong> can we do it for you, and do you want to?</li>
+<li><strong>Follow-up that keeps deals alive</strong> between calls, so your pipeline stops leaking.</li>
 </ul>
 
-<h2>What it looks like inside the group</h2>
+<h2>How it works</h2>
 <ol class="steps">
-<li><strong>A sales course in the classroom</strong> that walks through the conversation from first hello to decision.</li>
-<li><strong>Live role-play on the calls.</strong> It is uncomfortable, and that is why it works.</li>
-<li><strong>Call breakdowns.</strong> Bring a real conversation that went sideways and we will find the moment it turned.</li>
+<li><strong>Free intro call.</strong> We look at what you sell, where deals stall, and whether I can help. If I can't, I'll say so.</li>
+<li><strong>Send me your calls.</strong> Recordings, notes, or the deal that's stuck. I'd rather work on real conversations than theory.</li>
+<li><strong>We meet one-on-one.</strong> We find the moment the call turned, fix it, and role-play it until it sounds like you.</li>
+<li><strong>You run it on your next call.</strong> Then we do it again. That's how it sticks.</li>
 </ol>
 
-<div class="box"><p>"His insights on how to handle objections and how to close clients is top notch... Chris is the best I've had by far." <br><span style="color:var(--fg3);font-size:14px">Chris Wright, on Trustpilot. Reviews describe being coached by Chris in his professional work, not this community. <a href="/reviews/">See all reviews</a>.</span></p></div>
+<h2 id="pricing">Pricing</h2>
+<p>Month to month. No contract and no setup fee. Every option starts with the same free intro call.</p>
+<div class="tiers">
+<div class="tier top"><span class="flag">Most popular</span><span class="tg">One-on-one</span><h3>1:1 Coaching</h3><div class="pr">$497<small>/ month</small></div><p class="for">For the owner or rep who wants a coach in their corner and steady progress.</p><ul><li>Two private coaching calls a month</li><li>Call reviews between sessions</li><li>Help on live deals when one gets stuck</li><li>Role-play on your real prospects</li></ul><a class="btn b1" href="https://link.crmvo.com/widget/bookings/intromeetingppf" target="_blank" rel="noopener">Book a call &rarr;</a></div>
+<div class="tier"><span class="tg">One-on-one</span><h3>1:1 Weekly</h3><div class="pr">$997<small>/ month</small></div><p class="for">For people with a full pipeline who want to move fast.</p><ul><li>A private coaching call every week</li><li>Call reviews between sessions</li><li>A game plan for each open deal</li><li>Follow-up and word tracks built for your offer</li></ul><a class="btn b2" href="https://link.crmvo.com/widget/bookings/intromeetingppf" target="_blank" rel="noopener">Book a call &rarr;</a></div>
+<div class="tier"><span class="tg">Group &middot; opening soon</span><h3>The Sales Room</h3><div class="pr">$97<small>/ month</small></div><p class="for">A monthly sales membership. Founding rate for the first members in.</p><ul><li>The full sales course</li><li>Live group call with role-play</li><li>Call breakdowns on real deals</li><li>Founding rate stays as long as you do</li></ul><a class="btn b2" href="mailto:chris@profitsthroughpurpose.com?subject=Sales%20Room%20waitlist&amp;body=Add%20me%20to%20the%20Sales%20Room%20waitlist.">Join the waitlist</a></div>
+</div>
+<p style="font-size:14.5px;color:var(--fg3)">Need a whole team trained, or a part-time sales leader? <a href="/work-with-me/">See how that works</a>.</p>
 
-<div class="who"><img src="/assets/chris-deloach.jpeg" alt="Chris Deloach, founder of Profits Through Purpose" width="104" height="104" loading="lazy"><p><strong>Chris Deloach</strong> founded Profits Through Purpose in 2023 after about 20 years in sales and business: contracting, insurance, and a multi-million dollar agency of his own. <a href="/about/">Read his story</a>.</p></div>
+<h2>What people I've coached say</h2>
+<div class="revs"><article class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><h3>The best mentor I&#x27;ve had by far</h3><p>“His insights on how to handle objections and how to close clients is top notch. I&#x27;ve been an advisor for 25 years and have had dozens of mentors. Chris is the best I&#x27;ve had by far.”</p><div class="by"><div><strong>Chris Wright</strong><span>Financial advisor · 25 years</span></div><a href="https://www.trustpilot.com/reviews/6973c4cf73dee3e7cbc3ca51" target="_blank" rel="noopener">Verified on Trustpilot ↗</a></div></article><article class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><h3>The challenge I needed</h3><p>“The coaching I&#x27;ve received has been straightforward, practical, and enough of a challenge that sparked commitment to the process. Chris has a great way of helping me slow down, get clear, and connect with a client&#x27;s ‘Why’ before jumping into strategy.”</p><div class="by"><div><strong>Bethel</strong><span>Financial advisor</span></div><a href="https://www.trustpilot.com/reviews/69333d5359bce003d9666d8f" target="_blank" rel="noopener">Verified on Trustpilot ↗</a></div></article></div>
+<p style="font-size:13px;color:var(--fg4)">Reviews describe being coached by Chris in his professional work. Past results are not a promise of yours. <a href="/reviews/">See all reviews</a>.</p>
 
-<h2>Questions owners ask first</h2>
-<div class="faq"><details><summary>I am not a natural salesperson. Will this work for me?</summary><p>Yes. This approach is built on listening and asking better questions, not on charisma or pressure. Most owners find it easier than what they were doing.</p></details><details><summary>Do you teach scripts?</summary><p>You get structure, not lines to read. People can tell when they are being read to. You learn the order of the conversation and put it in your own words.</p></details><details><summary>What kind of businesses is this for?</summary><p>Owners and solo operators who sell a service or a higher-priced offer through conversations: coaches, consultants, contractors, agencies, and the like.</p></details></div>
-<div class="cta"><h2>Sell without sounding like a salesman.</h2><p>The sales course, the live role-play, and the call breakdowns all live inside the group.</p><div class="btns"><a class="btn b1" href="https://www.skool.com/profits-through-purpose-8819" target="_blank" rel="noopener">Join the group on Skool &rarr;</a><a class="btn b2" href="https://link.crmvo.com/widget/bookings/intromeetingppf" target="_blank" rel="noopener">Book a call with Chris</a></div><p class="sm">Free to join right now. No card required. Opens on Skool.</p></div>
-<h2>More ways in</h2><div class="grid"><a class="card" href="/business-coaching/"><span class="tg">Coaching</span><h3>Business Coaching</h3><p>Pick the right model, fix the foundation, and build something that holds.</p></a><a class="card" href="/purpose-coaching/"><span class="tg">Coaching</span><h3>Life & Purpose Coaching</h3><p>Get clear on what you are building toward before you build another thing.</p></a><a class="card" href="/business-credit/"><span class="tg">Education</span><h3>Business Credit</h3><p>Build business credit that stands apart from your personal credit.</p></a><a class="card" href="/business-funding/"><span class="tg">Capital</span><h3>Business Funding</h3><p>Understand your capital options and when borrowing makes sense.</p></a></div>
+<a class="bkb" href="/book/"><img src="/book/book-cover.jpg" alt="There's No Such Thing as Shopping, a free book by Chris Deloach" width="80" height="128" loading="lazy"><span><span class="tg">Not ready to talk yet?</span><strong>Read the free book first</strong><em>There's No Such Thing as Shopping. Fifteen ten-minute chapters, each with something to try on your next call.</em><b>Get the free book &rarr;</b></span></a>
+
+<div class="who"><img src="/assets/chris-deloach.jpeg" alt="Chris Deloach, sales coach and founder of Profits Through Purpose" width="104" height="104" loading="lazy"><p><strong>Chris Deloach</strong> has spent more than 23 years in sales and sales leadership. He has built businesses, trained and led sales teams, and broken down thousands of real sales calls. <a href="/about/">Read his story</a>.</p></div>
+
+<h2>Questions people ask first</h2>
+<div class="faq"><details><summary>Who is this for?</summary><p>Anyone who sells a service through conversations: business owners, financial advisors, insurance agents, consultants, contractors, coaches, and sales reps. If your income depends on what happens on a call or across a table, this fits.</p></details><details><summary>Is there a contract?</summary><p>No. Coaching is month to month. Stay as long as it is paying for itself.</p></details><details><summary>What happens on a coaching call?</summary><p>We work on your real deals. You bring a call that went sideways or a prospect who went quiet, we find the moment it turned, and you leave with what to say next. Then we role-play it until it sounds like you.</p></details><details><summary>I am not a natural salesperson. Will this work for me?</summary><p>Yes. This is built on listening and asking better questions, not on charisma or pressure. Most people find it easier than what they were doing.</p></details><details><summary>Do you teach scripts?</summary><p>You get structure, not lines to read. People can tell when they are being read to. You learn the order of the conversation and put it in your own words.</p></details><details><summary>Do you coach sales teams?</summary><p>Yes. If you need a team trained or a part-time sales leader, that is a separate engagement. Book a call and we will scope it.</p></details><details><summary>How do I start?</summary><p>Book a free intro call. We talk through what you sell, where deals are stalling, and which option fits. If I can't help, I'll tell you on that call.</p></details></div>
+<div class="cta"><h2>Bring me the deal that's stuck.</h2><p>The intro call is free. You'll leave it knowing where your calls are breaking, whether we work together or not.</p><div class="btns"><a class="btn b1" href="https://link.crmvo.com/widget/bookings/intromeetingppf" target="_blank" rel="noopener">Book a free intro call &rarr;</a><a class="btn b2" href="/book/">Get the free book</a></div><p class="sm">Month to month. No contract.</p></div>
+<h2>More ways in</h2><div class="grid"><a class="card" href="/business-coaching/"><span class="tg">Coaching</span><h3>Business Coaching</h3><p>Pick the right model, fix the foundation, and build something that holds.</p></a><a class="card" href="/work-with-me/"><span class="tg">Teams</span><h3>Fractional Sales Leader</h3><p>Need someone to build, train, and lead your sales team? I can step in part-time.</p></a><a class="card" href="https://www.skool.com/profits-through-purpose-8819" target="_blank" rel="noopener"><span class="tg">Community</span><h3>The Brotherhood</h3><p>The men's group on Skool. Free to join right now.</p></a></div>
 
 </div></main>
 <footer><div class="wrap"><div class="cols">
 <div><h5>Coaching</h5><a href="/coaching/">All coaching</a><a href="/business-coaching/">Business Coaching</a><a href="/sales-coaching/">Sales Coaching</a><a href="/purpose-coaching/">Life &amp; Purpose Coaching</a></div>
 <div><h5>Capital</h5><a href="/business-credit/">Business Credit</a><a href="/business-funding/">Business Funding</a></div>
-<div><h5>Learn</h5><a href="/the-path/">The Path</a><a href="/about/">About Chris Deloach</a><a href="/reviews/">Reviews</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a></div>
+<div><h5>Learn</h5><a href="/the-path/">The Path</a><a href="/book/">Free Book</a><a href="/about/">About Chris Deloach</a><a href="/reviews/">Reviews</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a></div>
 <div><h5>Connect</h5><a href="https://www.skool.com/profits-through-purpose-8819" target="_blank" rel="noopener">Join the group on Skool</a><a href="/work-with-me/">Work with Chris 1:1</a><a href="https://www.youtube.com/channel/UCFqIUKQBpcdxHYGtKY1C3Lg" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/ptp.funding" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@chrisdeloach1" target="_blank" rel="noopener">TikTok</a><a href="https://www.facebook.com/profitsthroughpurposeconsulting/" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/company/profits-through-purpose/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:chris@profitsthroughpurpose.com">Email Chris</a></div>
 </div><div class="cp">&copy; 2026 Profits Through Purpose &middot; CCD Agency, LLC &middot; <a style="display:inline" href="/">Home</a> &middot; <a style="display:inline" href="/terms.html">Terms</a> &middot; <a style="display:inline" href="/privacy.html">Privacy</a> &middot; <a style="display:inline" href="/disclaimer.html">Disclaimer</a><br>We help men take control of their time and their money so they can put it toward the Kingdom of God.<br>Educational content only. Not legal, tax, or financial advice. No results are guaranteed.</div></div></footer>
-<div class="sticky"><a href="https://www.skool.com/profits-through-purpose-8819" target="_blank" rel="noopener">Join the group free &rarr;</a></div>
+<div class="sticky"><a href="https://link.crmvo.com/widget/bookings/intromeetingppf" target="_blank" rel="noopener">Book a free intro call &rarr;</a></div>
 </body>
 </html>
