@@ -73,7 +73,7 @@ if(new URLSearchParams(location.search).get('from')==='review'){
   document.querySelector('.hd .k').textContent='Last step';
   document.querySelector('.hd h1').innerHTML='Got it. Now <span class="g">pick a time.</span>';
   document.querySelector('.hd .lede').textContent="Your answers are in. Choose a time below and Chris will call you. It takes about 20 minutes.";
-  try{if(!sessionStorage.getItem('ptp_lead')){sessionStorage.setItem('ptp_lead','1');gtag('event','generate_lead',{form_name:'sales_system_review'});}}catch(e){}
+  try{if(!sessionStorage.getItem('ptp_lead')){sessionStorage.setItem('ptp_lead','1');gtag('event','generate_lead',{form_name:'free_coaching_call'});}}catch(e){}
 }
 </script>
 </body>
