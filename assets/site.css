@@ -226,3 +226,10 @@ header nav a.only-m{display:none}
 .pillar p.you{color:var(--fg2);font-size:16px}
 @media(max-width:720px){.hero{padding:128px 0 46px}.offer{margin-bottom:26px}}
 .hook,.offer,.hero .sub,.lp h1{text-wrap:balance}
+.hm h1.name{font-family:'Sora','Inter',sans-serif;font-weight:600;font-stretch:normal;text-transform:none;letter-spacing:-.045em;line-height:1.14;font-size:clamp(42px,6.9vw,88px);max-width:none;margin-bottom:20px;background:none;color:#fff}
+.hm h1.name .g{display:inline-block;padding:0 .06em .06em 0;background:linear-gradient(100deg,#C99343 0%,#F3D57E 30%,#E2B65C 44%,#FFF8DC 50%,#E2B65C 56%,#F3D57E 70%,#C99343 100%) 100% 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s ease-in-out infinite}
+@keyframes sheen{0%,25%{background-position:100% 0}75%,100%{background-position:0 0}}
+.hm .hero .offer{font-family:'Sora','Inter',sans-serif;font-weight:400;letter-spacing:.01em;color:var(--fg2)}
+.hm .hero h2.hook{font-family:'Sora','Inter',sans-serif;font-weight:500;font-stretch:normal;letter-spacing:-.03em}
+@media(max-width:720px){.hm h1.name{font-size:clamp(28px,10.2vw,68px)}.hm h1.name .g{display:block;padding-right:0}}
+@media(prefers-reduced-motion:reduce){.hm h1.name .g{animation:none}}
