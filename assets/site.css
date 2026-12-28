@@ -219,3 +219,10 @@ header nav a.only-m{display:none}
 .pillars.list li:before{content:'';position:absolute;left:0;top:8px;width:7px;height:7px;border-radius:2px;background:var(--gold)}
 .sec .lead+.lead{margin-top:0}
 @media(min-width:861px){.meet{grid-template-columns:260px 1fr}}
+.hm h1.name{font-size:clamp(38px,7.4vw,96px);margin-bottom:18px}
+.offer{font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(15px,1.9vw,21px);letter-spacing:.06em;color:var(--fg);margin:0 auto 34px}
+.lp .offer{margin-bottom:16px;color:var(--gold)}
+.hero h2.hook{font-family:'Archivo',sans-serif;font-weight:700;font-stretch:104%;font-size:clamp(25px,3.3vw,40px);line-height:1.2;letter-spacing:-.01em;color:var(--fg);max-width:800px;margin:0 auto 16px}
+.pillar p.you{color:var(--fg2);font-size:16px}
+@media(max-width:720px){.hero{padding:128px 0 46px}.offer{margin-bottom:26px}}
+.hook,.offer,.hero .sub,.lp h1{text-wrap:balance}
