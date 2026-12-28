@@ -212,3 +212,10 @@ header nav a.only-m{display:none}
 @media(max-width:860px){.hero.split{padding:130px 0 50px}.hero.split>.w{grid-template-columns:1fr;gap:34px}.pillars.four{grid-template-columns:1fr}.hero.split h1{font-size:clamp(33px,9.4vw,48px)}}
 .hero .cta-big{text-align:center}
 @media(max-width:720px){.revs.swipe{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:24px -24px;padding:0 24px 10px;-webkit-overflow-scrolling:touch}.revs.swipe .rev{flex:0 0 84%;scroll-snap-align:center}.meet.solo img{display:none}}
+.fivestar{margin:26px 0 0;font-size:16px;color:var(--fg)}.fivestar a{border:0;color:var(--fg)}
+.pillars.list .pillar{display:flex;flex-direction:column}
+.pillars.list ul{list-style:none;margin:0 0 18px;padding:0;flex:1}
+.pillars.list li{position:relative;padding-left:20px;font-size:15px;line-height:1.5;color:var(--fg2)}
+.pillars.list li:before{content:'';position:absolute;left:0;top:8px;width:7px;height:7px;border-radius:2px;background:var(--gold)}
+.sec .lead+.lead{margin-top:0}
+@media(min-width:861px){.meet{grid-template-columns:260px 1fr}}
