@@ -363,4 +363,4 @@ main h2[id]{scroll-margin-top:90px}
 .say{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin:24px 0}
 .say p{margin:0;border:1px solid var(--line2);border-radius:16px;padding:22px 24px;font-family:'Outfit','Inter',sans-serif;font-size:20px;line-height:1.35;color:#fff;background:#0B0A09}
 .sv,.sv iframe{background:#0b0a09!important}
-@media(max-width:620px){.bkr{grid-template-columns:1fr;gap:24px;padding:24px}.bkr>a,.tc{max-width:190px;width:100%}}
+@media(max-width:620px){.bkr{grid-template-columns:1fr;gap:24px;padding:24px}.bkr>a,.bkr>img,.tc{max-width:190px;width:100%}}
