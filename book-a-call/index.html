@@ -76,5 +76,8 @@ if(new URLSearchParams(location.search).get('from')==='review'){
   try{if(!sessionStorage.getItem('ptp_lead')){sessionStorage.setItem('ptp_lead','1');gtag('event','generate_lead',{form_name:'free_coaching_call'});}}catch(e){}
 }
 </script>
+<script>
+addEventListener('message',function(e){if(e.origin!=='https://link.crmvo.com')return;var d=Array.isArray(e.data)?e.data[0]:e.data;if(d==='msgsndr-booking-complete'){try{if(!sessionStorage.getItem('ptp_book')){sessionStorage.setItem('ptp_book','1');gtag('event','generate_lead',{form_name:'free_coaching_call'});}}catch(x){}}});
+</script>
 </body>
 </html>
