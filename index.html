@@ -257,6 +257,10 @@ footer .c{grid-template-columns:repeat(2,minmax(0,1fr))}
 .ft{text-align:center;margin:clamp(34px,4vw,52px) auto 0;max-width:42em}.ft b{color:var(--ink);font-weight:500}
 @media(max-width:900px){.s3{grid-template-columns:minmax(0,1fr);gap:34px}.s3:before{left:50%;right:auto;top:0;bottom:60px;width:1px;height:auto}.s3>li{padding-top:76px}.s3>li:after{top:76px}}
 @media(prefers-reduced-motion:reduce){.btn:after,.big:before{display:none}*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+.trk li>.lab{margin:0 0 6px;font-size:15px}.trk li:before{top:7px!important}
+.js .trk li{filter:blur(7px);opacity:.16;transition:opacity .9s,filter .9s}.js .trk li.l{filter:none;opacity:1}
+.trk .end{color:var(--ink);font-size:20px;margin-top:26px}
+@media(prefers-reduced-motion:reduce){.js .trk li{filter:none;opacity:1}}
 </style>
 </head>
 <body>
@@ -287,14 +291,14 @@ footer .c{grid-template-columns:repeat(2,minmax(0,1fr))}
 
 <section class="tr" id="how">
 <div class="w">
-<div class="stick rv"><h2>How a sale gets away.</h2><p>Here’s an example. A woman calls about your service. She likes you. Then she says "let me think about it," and you never hear from her again.</p><p>What went wrong? Let’s start at the end and go backward.</p></div>
+<div class="stick rv"><h2>Something broke. Do you know where?</h2><p>You feel it at the end, when the sale doesn’t happen. But that’s hardly ever where it started.</p><p>Go back one step at a time.</p></div>
 <ol class="trk" id="trk">
 <svg aria-hidden="true" preserveAspectRatio="none"><line id="tb" x1="16" x2="16" stroke="#2f281c" stroke-width="1.5"/><line id="ta" x1="16" x2="16" stroke="#e6bd68" stroke-width="2"/><line id="tc" x1="16" x2="16" stroke="#e6bd68" stroke-width="2"/><circle id="sp" cx="16" r="5" fill="#fff3bd"/></svg>
-<li><h3>She stopped answering.</h3><p>This is the part you see, so it’s the part you try to fix.</p></li>
-<li><h3>Before that, you followed up.</h3><p>Two texts and a voicemail.</p><b class="vd">Not the problem. Keep going.</b></li>
-<li><h3>Before that, she heard the price.</h3><p>She got quiet right here. So it must be the price, right?</p><b class="vd">Not yet. One more step.</b></li>
-<li class="brk"><h3>Before that, you gave your pitch.</h3><p>Nobody asked her why she called. So when she heard the price, she had nothing to weigh it against.</p><em>There it is. This is where you lost her.</em></li>
-<li><h3>Now you know what to fix.</h3><p>One question, asked before the pitch. You didn’t need a lower price or more leads.</p><p><a class="ln" href="#where">Now let’s look at yours</a></p></li>
+<li><p class="lab">You are here</p><h3>They didn’t buy.</h3><p>You know that much. You just don’t know why.</p></li>
+<li><p class="lab">One step back</p><h3>Was it the follow-up?</h3><p>They went quiet. Or did you?</p></li>
+<li><p class="lab">Two steps back</p><h3>Was it the price?</h3><p>That’s what they told you. Is that what they meant?</p></li>
+<li class="brk"><p class="lab">Three steps back</p><h3>Was it something you never asked?</h3><p>They heard all about you. Did you ever find out why they came?</p><em>Miss it here, and everything after it falls apart.</em></li>
+<li><p class="lab">Before you ever said hello</p><h3>Or was it already broken?</h3><p>The wrong people, showing up for the wrong reason.</p><p class="end">It’s in there somewhere. Finding it is what I do.</p><p><a class="ln" href="#where">See what it might be</a></p></li>
 </ol>
 </div>
 </section>
