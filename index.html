@@ -295,10 +295,11 @@ footer .c{grid-template-columns:repeat(2,minmax(0,1fr))}
 <ol class="trk" id="trk">
 <svg aria-hidden="true" preserveAspectRatio="none"><line id="tb" x1="16" x2="16" stroke="#2f281c" stroke-width="1.5"/><line id="ta" x1="16" x2="16" stroke="#e6bd68" stroke-width="2"/><line id="tc" x1="16" x2="16" stroke="#e6bd68" stroke-width="2"/><circle id="sp" cx="16" r="5" fill="#fff3bd"/></svg>
 <li><p class="lab">You are here</p><h3>They didn’t buy.</h3><p>You know that much. You just don’t know why.</p></li>
+<li><p class="lab">The easy one to blame</p><h3>Was it a bad lead?</h3><p>"They were just shopping." "They couldn’t afford it." Maybe. Then why did they show up?</p></li>
 <li><p class="lab">One step back</p><h3>Was it the follow-up?</h3><p>They went quiet. Or did you?</p></li>
 <li><p class="lab">Two steps back</p><h3>Was it the price?</h3><p>That’s what they told you. Is that what they meant?</p></li>
 <li class="brk"><p class="lab">Three steps back</p><h3>Was it something you never asked?</h3><p>They heard all about you. Did you ever find out why they came?</p><em>Miss it here, and everything after it falls apart.</em></li>
-<li><p class="lab">Before you ever said hello</p><h3>Or was it already broken?</h3><p>The wrong people, showing up for the wrong reason.</p><p class="end">It’s in there somewhere. Finding it is what I do.</p><p><a class="ln" href="#where">See what it might be</a></p></li>
+<li><p class="lab">Before you ever said hello</p><h3>Or was it already broken?</h3><p>Something made them reach out. Is that what they heard when they got to you?</p><p class="end">It’s in there somewhere. Finding it is what I do.</p><p><a class="ln" href="#where">See what it might be</a></p></li>
 </ol>
 </div>
 </section>
@@ -415,12 +416,12 @@ function draw(){
  $('hd').classList.toggle('on',y>40);
  if(!calm&&y<H*1.2)$('hall').style.setProperty('--z',(1.16-.16*Math.min(1,y/H)).toFixed(4));
  says.forEach(s=>{if(calm||s.getBoundingClientRect().top<H*.72)s.classList.add('l')});
- const r=trk.getBoundingClientRect(),m=lis.map(mid),pos=calm?1e5:H*.62-r.top,b0=(m[2]+m[3])/2+10,b1=(m[3]+m[4])/2-10;
- set($('tb'),m[0],m[4]);
+ const r=trk.getBoundingClientRect(),m=lis.map(mid),pos=calm?1e5:H*.62-r.top,k=lis.findIndex(l=>l.classList.contains("brk")),z=m[m.length-1],b0=(m[k-1]+m[k])/2+10,b1=(m[k]+m[k+1])/2-10;
+ set($('tb'),m[0],z);
  set($('ta'),m[0],Math.min(pos,b0));
- set($('tc'),b1,Math.min(pos,m[4]));
+ set($('tc'),b1,Math.min(pos,z));
  $('tb').setAttribute('stroke-dasharray','2 8');
- const inG=pos>b0&&pos<b1;$('sp').setAttribute('cy',Math.max(m[0],Math.min(inG?b0:pos,m[4])));$('sp').style.opacity=calm||pos<m[0]?0:inG?.25:1;
+ const inG=pos>b0&&pos<b1;$('sp').setAttribute('cy',Math.max(m[0],Math.min(inG?b0:pos,z)));$('sp').style.opacity=calm||pos<m[0]?0:inG?.25:1;
  lis.forEach((l,i)=>l.classList.toggle('l',pos>=m[i]-4));
 }
 const T=[["They ask the price and vanish","They often didn't see enough of their own problem to weigh the price against.","What got talked about before the price came up."],["They say \"let me think about it\"","It's often not a no. They're unsure about something, and nobody asked what.","The last five minutes of the call, and whether you set a next step."],["They book and don't show up","Whatever made them book often went cold, and nobody brought it back up.","What they hear from you between booking and the call."],["They go with somebody cheaper","You often looked the same as the other guy, so price was the only thing left to compare.","Whether anybody asked what they'd already tried, and why it didn't work."],["Referrals buy, but ad leads don't","Referrals show up trusting you. A stranger has to get there first, and that part often gets skipped.","Whether both of them are going through the same process."]].map(r=>r.map(x=>x.replace(/(\w)'(\w)/g,'$1\u2019$2').replace(/"(.*?)"/g,'\u201c$1\u201d')));
